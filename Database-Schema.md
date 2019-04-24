@@ -1,7 +1,7 @@
 ### `users`
 
 | column name     | data type | details                        |
-|-----------------|-----------|--------------------------------|
+|:----------------|:----------|:-------------------------------|
 | `id`            | integer   | not null, primary key          |
 | `email`         | string    | not null, indexed, unique      |
 | `username`      | string    |                                |
@@ -17,7 +17,7 @@
 ### `workspaces`
 
 | column name        | data type | details                        |
-|--------------------|-----------|--------------------------------|
+|:-------------------|:----------|:-------------------------------|
 | `id`               | integer   | not null, primary key          |
 | `name`             | string    | not null                       |
 | `primary_owner_id` | integer   | not null, indexed, foreign key |
@@ -33,7 +33,7 @@
 ### `channels`
 
 | column name    | data type | details                        |
-|----------------|-----------|--------------------------------|
+|:---------------|:----------|:-------------------------------|
 | `id`           | integer   | not null, primary key          |
 | `workspace_id` | integer   | not null, indexed, foreign key |
 | `user_id`      | integer   | not null, indexed, foreign key |
@@ -48,7 +48,7 @@
 ### `messages`
 
 | column name         | data type | details                        |
-|---------------------|-----------|--------------------------------|
+|:--------------------|:----------|:-------------------------------|
 | `id`                | integer   | not null, primary key          |
 | `channel_id`        | integer   | not null, indexed, foreign key |
 | `parent_id`         | integer   | indexed, foreign key           |
@@ -64,7 +64,7 @@
 ### `default_channels`
 
 | column name    | data type | details                        |
-|----------------|-----------|--------------------------------|
+|:---------------|:----------|:-------------------------------|
 | `id`           | integer   | not null, primary key          |
 | `channel_id`   | integer   | not null, indexed, foreign key |
 | `workspace_id` | integer   | not null, indexed, foreign key |
