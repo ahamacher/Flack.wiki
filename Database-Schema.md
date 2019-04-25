@@ -7,13 +7,12 @@
 | `username`       | string    |                                |
 | `password_digest`| string    |                                |
 | `session_token`  | string    | not null, indexed, unique      |
-| `workspace_id`   | integer   | not null, foreign key, indexed |
 | `created_at`     | datetime  | not null                       |
 | `updated_at`     | datetime  | not null                       |
 
 * index on `email, unique: true`
 * index on `session_token, unique: true`
-* `workspace_id` references `workspaces`
+* has_many `workspaces` relationship through `channels`
 
 ### `workspaces`
 
@@ -30,6 +29,7 @@
 * index on `primary_owner_id, unique: true`
 * index on `url, unique: true`
 * `primary_owner_id` references `users`
+* has_many `users` relationship through `channels` 
 
 ### `channels`
 
@@ -38,6 +38,7 @@
 | `id`           | integer   | not null, primary key          |
 | `workspace_id` | integer   | not null, indexed, foreign key |
 | `user_id`      | integer   | not null, indexed, foreign key |
+| `default`      | boolean   | not null, default: false       |
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
 
@@ -61,19 +62,3 @@
 * index on `parent_id, unique: true`
 * `parent_id` references `messages`
 * `channel_id` references `channel`
-
-### `default_channels`
-
-| column name    | data type | details                        |
-|:---------------|:----------|:-------------------------------|
-| `id`           | integer   | not null, primary key          |
-| `channel_id`   | integer   | not null, indexed, foreign key |
-| `workspace_id` | integer   | not null, indexed, foreign key |
-| `created_at`   | datetime  | not null                       |
-| `updated_at`   | datetime  | not null                       |
-
-* joins `workspaces` and `channels`
-* index on `channel_id`
-* index on `workspace_id`
-
-
