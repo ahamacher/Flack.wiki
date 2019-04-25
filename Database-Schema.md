@@ -54,11 +54,14 @@
 | `id`                | integer   | not null, primary key          |
 | `channel_id`        | integer   | not null, indexed, foreign key |
 | `parent_id`         | integer   | indexed, foreign key           |
+| `author_id`         | integer   | not null, indexed, foreign key |
 | `body`              | text      | not null                       |
 | `created_at`        | datetime  | not null                       |
 | `updated_at`        | datetime  | not null                       |
 
-* index on `channel_id, unique: true`
-* index on `parent_id, unique: true`
+* index on `channel_id`
+* index on `parent_id`
+* index on `author_id`
+* `author_id` references `users`
 * `parent_id` references `messages`
 * `channel_id` references `channel`
