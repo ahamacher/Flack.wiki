@@ -5,13 +5,13 @@
   entities: {
     users: {
       id: 6,
-      email: MarioM@gmail.com,
-      username: 'mister mario' 
+      email: "MarioM@gmail.com",
+      username: "mister mario" 
     },
     workspaces: {
       id: 3,
-      name: 'Nintendo Fan',
-      url: 'https://nintendo-fan.flack.com'
+      name: "Nintendo Fan",
+      url: "https://nintendo-fan.flack.com"
     },
     channels: {
       id: 325,
