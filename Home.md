@@ -5,3 +5,4 @@ Welcome to my wiki page for my Slack clone.
 
 * [Schema](https://github.com/ahamacher/Flack/wiki/Database-Schema)
 * [Sample State](https://github.com/ahamacher/Flack/wiki/Sample-State)
+* [MVP List](https://github.com/ahamacher/Flack/wiki/MVP-List)
