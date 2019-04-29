@@ -1,4 +1,3 @@
-## MVP List
 Flack a slack clone is a chat application that connects users in real time to chat and pass flack around.
 
 ### 1. Hosting on Heroku (04/30/19)
