@@ -1,5 +1,5 @@
 # Flack Design Documents
-Live-site: slack-clone
+Live-site: [Flack](#)
 
 Welcome to my wiki page for my Slack clone.
 
