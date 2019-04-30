@@ -1,9 +1,9 @@
-Our components are organized as follows:
+**Our components are organized as follows:**
 * `Root`
   * `App`
     * `MainComponent` 
 
-the following routes, defined in `App` will render components on the page:
+**the following routes, defined in `App` will render components on the page:**
 * `/`
   * `splash`
     * `/login`
@@ -14,7 +14,7 @@ the following routes, defined in `App` will render components on the page:
 * `/` redirects to session_form or splash
 * if a user is signed in `/` will redirect them to `/channel/default`
 
-the following routes, defined in `MainComponent` will render components on the page:
+**the following routes, defined in `MainComponent` will render components on the page:**
   * `/channel/name`
     * `channelFeed`
     * `messageForm`
