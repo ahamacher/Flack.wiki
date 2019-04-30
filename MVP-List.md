@@ -5,10 +5,11 @@ Flack a slack clone is a chat application that connects users in real time to ch
 * Users can Signup, Login, Logout
 * Demo user to test out features
 * Users access is restricted unless logged in
-### 3. Live chat (05/04/19, 3 days)
+### 3. Live chat (05/04/19, 3 days) (CRUD)
 * Logged in users send messages
 * Users can view messages
 * Users can edit their own messages
+* Users can delete their own messages
 ### 4. Channels (05/06/19, 2 days)
 * Users can belong to multiple channels
 * Channel messages are unique per-channel.
