@@ -19,6 +19,7 @@
 |:---------------|:----------|:-------------------------------|
 | `id`           | integer   | not null, primary key          |
 | `user_id`      | integer   | not null, indexed, foreign key |
+| `is_dm`        | boolean   | not null, default: false       |
 | `default`      | boolean   | not null, default: false       |
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
@@ -45,3 +46,18 @@
 * `author_id` references `users`
 * `parent_id` references `messages`
 * `channel_id` references `channel`
+
+### `dm_joins`
+| column name    | data type | details                        |
+|:---------------|:----------|:-------------------------------|
+| `id`           | integer   | not null, primary key          |
+| `user_id`      | integer   | not null, indexed, foreign key |
+| `channel_id`   | integer   | not null, indexed, foreign key |
+| `created_at`   | datetime  | not null                       |
+| `updated_at`   | datetime  | not null                       |
+
+* index on `user_id`
+* index on `channel_id`
+* `user_id` references `users`
+* `channel_id` references `channel`
+* `users` to `channel` has a `many to many` relationship
