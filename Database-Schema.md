@@ -18,13 +18,13 @@
 | column name    | data type | details                        |
 |:---------------|:----------|:-------------------------------|
 | `id`           | integer   | not null, primary key          |
-| `user_id`      | integer   | not null, indexed, foreign key |
+| `author_id`    | integer   | not null, indexed, foreign key |
 | `is_dm`        | boolean   | not null, default: false       |
 | `default`      | boolean   | not null, default: false       |
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
 
-* index on `user_id, unique: true`
+* index on `author_id`
 * `workspace_id` references `workspaces`
 * `user_id` references `users`
 
