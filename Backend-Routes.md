@@ -13,6 +13,6 @@
 * `DELETE` `/api/channel/:id` - Delete a channel
 ### `messages` 
 * `GET` `/api/channels/id/messages` - List of all messages, filter by channel
-* `POST` `/api/channels/id/messages` - Create a new message
+* `POST` `/api/messages` - Create a new message
 * `PATCH`  `/api/message/:id` - Edit a message
 * `DELETE` `/api/message/:id` - Delete message
