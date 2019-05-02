@@ -1,5 +1,5 @@
 # Flack Design Documents
-Live-site: [Flack](#)
+Live-site: [Flack](https://flack-apps.herokuapp.com/#/)
 
 Welcome to my wiki page for my Slack clone.
 
